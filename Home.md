@@ -8,11 +8,10 @@ Welcome to the violation-eclipse-plugin wiki!
 
 ## Instructions to build plugin
 
-1.       clone git repository under a specific folder
-2.       To compile sources
-* Launch from root folder of sources : mvn.bat clean package -Dtycho.targetPlatform=c:/eclipse3.6.1
-3.       To compile sources and create update_site_archive.zip  which is needed by Eclipse IDE
-* Launch ant -f build_adg_plugin.xml genPluginArchive
-* * update_site_archive.zip is created under .\com.castsoftware.devplugin.updatesite\target folder
+1. clone git repository under a specific folder
+2. To compile sources
+    * Launch from root folder of sources : mvn.bat clean package -Dtycho.targetPlatform=c:/eclipse3.6.1
+3. To compile sources and create update_site_archive.zip  which is needed by Eclipse IDE
+* Launch ant -f build_adg_plugin.xml genPluginArchive: update_site_archive.zip is created under .\com.castsoftware.devplugin.updatesite\target folder
 
 
